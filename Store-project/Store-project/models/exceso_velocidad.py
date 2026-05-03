@@ -1,0 +1,2 @@
+class excesoVelocidad(Exception):
+       pass
